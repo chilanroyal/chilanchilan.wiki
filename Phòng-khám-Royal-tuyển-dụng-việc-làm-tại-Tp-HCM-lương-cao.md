@@ -34,3 +34,4 @@ Nhằm xây dựng thương hiệu, mở rộng quy mô phát triển, Phòng kh
 +Quyền lợi: Làm việc trong môi trường thân thiện, năng động, trẻ trung, có cơ hội phát triển bản thân, thu nhập hấp dẫn, lương cứng + hoa hồng, phụ cấp tiền cơm, tiền chuyên cần, tham gia ứng tuyển khi phòng khám royal tuyển dụng bạn còn được đào tạo thêm về kiến thức nghề nghiệp,…
 
 Ngoài những vị trí trên thì Đa khoa Royal còn cần tuyển thêm nhiều vị trí khác như nhân viên Seo webite, thiết kế web, lễ tân, trợ lý, nhân viên thu mua, nhân viên kho,… Các ứng viên quan tâm đến phòng khám royal tuyển dụng có thể theo dõi thông tin tuyển dụng trên các website tìm việc hoặc liên hệ đến phòng nhân sự của phòng khám. Địa chỉ 202 Tô Hiến Thành, P.15. Q.10, hotline: (028) 6257 0101.
+Nguồn: ![phòng khám đa khoa royal tuyển dụng](https://phongkhamroyal.org/phong-kham-royal-tuyen-dung-viec-lam-tai-tp-hcm-luong-cao/)
