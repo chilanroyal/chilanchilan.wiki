@@ -23,3 +23,4 @@ Mang thai khiến mẹ đầu từ rất nhiều khoản chi phí để chăm s�
 Trước khi tiến hành thu phí các bác sĩ cũng sẽ tư vấn trước về các xét nghiệm, kiểm tra cần làm và đưa ra mức phí cụ thể. Nếu mẹ bầu đồng ý thì mới tiến hành việc khám thai chứ không có chuyện “vẽ thêm bệnh để thêm chi phí” như những phòng khám tư khác.
 
 Trên đây là những thông tin về việc khám thai tại phòng khám thai royal hy vọng đã mang đến cho thai phụ những kiến thức hữu ích nhằm chăm sóc, bảo vệ bé yêu chào đời một cách tốt nhất. Nếu như có bất kỳ thắc mắc nào các bạn hãy gọi đến hotline: (028) 6257 0101 để được các chuyên gia tư vấn miễn phí nhé.
+nguồn: [phòng khám thai](https://phongkhamroyal.org/phong-kham-thai-royal/)
