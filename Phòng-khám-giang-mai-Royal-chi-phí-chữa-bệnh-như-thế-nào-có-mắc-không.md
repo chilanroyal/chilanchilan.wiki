@@ -1,6 +1,6 @@
 Giang mai đang là nỗi ám ảnh không chỉ riêng cá nhân người mắc bệnh mà còn là vấn đề nhức nhối của xã hội khi khả năng lây lan rất nhanh. Tại Tp.HCM phòng khám giang mai royal đang là cơ sở có chuyên khoa chữa giang mai hiệu quả nhất hiện nay. Tỉ lệ chữa khỏi bệnh ở phòng khám này rất cao nhưng nhiều người còn băn khoăn về chi phí điều trị giang mai và tính bảo mật thông tin khi thăm khám tại đây. Hãy cùng theo dõi bài viết này để có lời giải đáp chính xác nhất nhé.
 
-![https://phongkhamroyal.org/wp-content/uploads/2018/06/phong-kham-giang-mai-royal-kham-xet-nghiem-giang-mai-hieu-qua.jpg](khám chữa giang mai có mắc không)
+![]([https://phongkhamroyal.org/wp-content/uploads/2018/06/phong-kham-giang-mai-royal-kham-xet-nghiem-giang-mai-hieu-qua.jpg)
 ## Chi phí khám chữa bệnh giang mai tại phòng khám giang mai Royal như thế nào
 Giang mai là bệnh xã hội do xoắn khuẩn giang mai có tên Treponema pallidum gây ra. Vì các dấu hiệu bệnh giang mai giai đoạn đầu rất khó nhận biết và dễ nhầm lẫn sang bệnh khác do đó bạn nên đến phòng khám giang mai royal khi nghi ngờ mình mắc bệnh, có quan hệ tình dục không an toàn với người đang bị giang mai. Đặc biệt là khi thấy xuất hiện các vết loét ở cơ quan sinh dục, đau đầu, sốt nhẹ, nổi hạch, nốt ban đối xứng màu hồng hoặc tím,…
 
@@ -14,7 +14,8 @@ Xét nghiệm là bước quan trọng để biết chính xác có phải bạn
 
 Giang mai giai đoạn 1: Bác sĩ sẽ áp dụng phương pháp soi trên kính hiển vi. Cách thực hiện như sau bác sĩ lấy mẫu bệnh phẩm tại các vết loét trên da, vết loét tại bộ phận sinh dục hay niêm mạc sau đó soi trên kính hiển vi giúp phát hiện được xoắn khuẩn giang mai.
 Xét nghiệm chẩn đoán giang mai giai đoạn 2: Phương pháp xét nghiệm mà phòng khám giang mai royal chỉ định lúc này là xét nghiệm máu bao gồm RPR và TPHA. Ở giai đoạn này xoắn khuẩn giang mai đã tấn công vào máu người bệnh nên xét nghiệm máu sẽ cho kết quả chính xác đến 99%.
-![https://phongkhamroyal.org/wp-content/uploads/2018/06/phong-kham-giang-mai-royal-va-chi-phi-chua-benh.jpg](xét nghiệm giang mai ở đâu tốt)
+
+![](https://phongkhamroyal.org/wp-content/uploads/2018/06/phong-kham-giang-mai-royal-va-chi-phi-chua-benh.jpg)
 Xét nghiệm giang mai giai đoạn cuối: Xoắn khuẩn giang mai đã tấn công vào hệ thần kinh trung ương  vì vậy xét nghiệm RPR dịch não tủy là phương pháp tối ưu.
 Điều trị bệnh giang mai tại phòng khám giang mai royal bác sĩ sẽ căn cứ vào mức độ nặng nhẹ, độ biến chứng của bệnh, sức khỏe hiện tại của người bệnh mà đưa ra phương pháp thích hợp, đó có thể là dùng thuốc tiêm, thuốc uống hay áp dụng liệu pháp miễn dịch cân bằng trong chữa trị. Giang mai là bệnh khó chữa, để lại nhiều biến chứng nặng nề do đó người bệnh cần tuân thủ đúng theo chỉ dẫn của bác sĩ trong việc dùng thuốc cũng như kiêng cử trong sinh hoạt hàng ngày.
 
